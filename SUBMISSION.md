@@ -1,8 +1,8 @@
 Submission Header: Problem 1 – High-Precision Bond Pricing Engine
 Candidate Name: Bharathi N
 Institution & Roll Identifier: College Of Engineering, Anna University & 2023103589
-GitHub Repository Link: [URL]
-Target Commit Hash: <FILL AFTER FINAL COMMIT>
+GitHub Repository Link: https://github.com/Bharathi-Nesan/Yubi-Challenge-Bharathi_N.git
+Target Commit Hash: 3a457178d8d7ee02233afb007cd337d1cc144bcf
 
 1. Problem Definition — The engine prices deterministic fixed-rate bullet bonds from validated terms and market data. “Price elasticity of demand” is interpreted as price sensitivity to yield: (dP/P)/(dy/y), not a microeconomic demand-curve estimate.
 
